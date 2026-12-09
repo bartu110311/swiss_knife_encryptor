@@ -473,4 +473,4 @@ Hello! My name is krateleux (bartu110311). I am a high school student who suppor
 
 ## License
 
-This project is lisenced with GNU GPLv3. You can read the license from [here](https://github.com/bartu110311/swiss_knife_encryptor?tab=GPL-3.0-1-ov-file)
+This project is lisenced with MIT License. You can read the license from [here](https://github.com/bartu110311/swiss_knife_encryptor?tab=MIT-1-ov-file)
